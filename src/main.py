@@ -1,5 +1,5 @@
-from models.defaultModel import DefaultModel
-from logic.defaultController import DefaultController
+from models import DefaultModel
+from logic import DefaultController
 from persistencia.DefaultRepository import DefaultRepository
 
 def run():
